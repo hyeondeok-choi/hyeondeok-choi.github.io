@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyeondeok Choi — AI-Based HVAC Engineer</title>
+  <meta name="description" content="Hyeondeok Choi — AI-Based HVAC Engineer working on energy forecasting and control systems. Publications, engineering projects, and conference activities.">
+  <meta name="theme-color" content="#0D1117">
+  <meta property="og:title" content="Hyeondeok Choi — AI-Based HVAC Engineer">
+  <meta property="og:description" content="Energy Forecasting & Control Systems · M.S., Kyungpook National University">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230D1117'/%3E%3Ctext x='16' y='22' font-family='Arial' font-size='15' font-weight='700' text-anchor='middle' fill='%2379C0FF'%3EHC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || /[?&]theme=light/.test(location.search)) document.documentElement.setAttribute('data-theme', 'light'); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#about">Hyeondeok Choi</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <button class="nav__theme" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ About ============ -->
+    <section id="about" class="section hero">
+      <img class="hero__photo" src="assets/profile.jpg" width="600" height="800" alt="Portrait of Hyeondeok Choi">
+      <div class="hero__text">
+        <h1>Hyeondeok Choi</h1>
+        <p class="hero__title"><span>AI-Based HVAC Engineer</span><span class="sep">|</span><span>Energy Forecasting &amp; Control Systems</span></p>
+        <p class="hero__degree">M.S., Kyungpook National University</p>
+        <p class="hero__bio">
+          I work on making HVAC systems predict and act. My research combines physics-based thermal models with machine learning to forecast building energy demand and control air-conditioning equipment.
+          At Kyungpook National University I developed a lightweight day-ahead power-consumption forecaster for system air conditioners under on-device memory limits. I also built a load-aware reinforcement-learning controller for multiple indoor units on top of a physics-based temperature model.
+        </p>
+        <ul class="tags" aria-label="Research interests">
+          <li><img src="https://img.shields.io/badge/HVAC%20Energy%20Forecasting-0A66C2?style=flat-square" alt="HVAC Energy Forecasting"></li>
+          <li><img src="https://img.shields.io/badge/Physics--Informed%20Modeling-2E7D32?style=flat-square" alt="Physics-Informed Modeling"></li>
+          <li><img src="https://img.shields.io/badge/Reinforcement%20Learning%20Control-6A4C93?style=flat-square" alt="Reinforcement Learning Control"></li>
+          <li><img src="https://img.shields.io/badge/On--Device%20Learning-D9480F?style=flat-square" alt="On-Device Learning"></li>
+          <li><img src="https://img.shields.io/badge/Building%20Energy%20Systems-0F766E?style=flat-square" alt="Building Energy Systems"></li>
+        </ul>
+        <ul class="links" aria-label="Contact">
+          <li><a href="mailto:hyeonori97@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>Email</a></li>
+          <li><a href="https://github.com/" id="link-github" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg>GitHub</a></li>
+          <li><span class="links__soon" title="LinkedIn profile coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn <small>coming soon</small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Publications ============ -->
+    <section id="publications" class="section">
+      <h2>Publications</h2>
+
+      <h3 class="subhead">International Conference Papers</h3>
+      <ol class="pubs">
+        <li class="pub">
+          <a class="pub__thumb" href="https://doi.org/10.1109/ASCC70886.2026.11702359" target="_blank" rel="noopener">
+            <img src="assets/papers/ascc2026.jpg" width="420" height="594" alt="ASCC 2026 paper, first page" loading="lazy">
+          </a>
+          <div class="pub__body">
+            <a class="pub__title" href="https://doi.org/10.1109/ASCC70886.2026.11702359" target="_blank" rel="noopener">Forecasting Energy Consumption with a Fourier Prior and 1D-CNN for Resource-Aware Learning</a>
+            <p class="pub__authors"><b>Hyeondeok Choi</b>, S.M. Lee</p>
+            <p class="pub__venue"><i>15th Asian Control Conference (ASCC 2026)</i> · Bali, Indonesia · Oral · 2026</p>
+            <p class="pub__note">A Fourier-series periodic prior combined with a dilated 1D-CNN encoder for day-ahead building energy forecasting under memory-constrained retraining.</p>
+            <p class="pub__result"><span>Key result</span> ~10× lower peak training memory and 43× fewer inference FLOPs than an attention-based baseline (TFT), with competitive accuracy.</p>
+            <p class="pub__links"><a class="chip" href="https://doi.org/10.1109/ASCC70886.2026.11702359" target="_blank" rel="noopener">DOI 10.1109/ASCC70886.2026.11702359</a></p>
+          </div>
+        </li>
+        <li class="pub">
+          <span class="pub__thumb"><img src="assets/papers/iccas2025.jpg" width="420" height="594" alt="ICCAS 2025 paper, first page" loading="lazy"></span>
+          <div class="pub__body">
+            <span class="pub__title">Physics-Informed Modeling and Reinforcement Learning for Robust Cooperative Control of Multi-Indoor-Unit HVAC Systems under Dynamic Thermal Loads</span>
+            <p class="pub__authors"><b>Hyeondeok Choi</b>, Jisu Song, and Sangmoon Lee</p>
+            <p class="pub__venue"><i>25th International Conference on Control, Automation and Systems (ICCAS 2025)</i> · Incheon, Korea · Poster · 2025</p>
+            <p class="pub__note">A physics-based temperature model identified from operation logs serves as the RL environment for cooperative control of multiple indoor units.</p>
+            <p class="pub__result"><span>Key result</span> 5-min-ahead temperature RMSE ≈ 0.2 °C on real logs. DQN outperformed PPO in target tracking (0.40 vs 0.99 °C).</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="subhead">Domestic Conference Presentation</h3>
+      <ol class="pubs">
+        <li class="pub">
+          <span class="pub__thumb"><img src="assets/papers/iset2026.jpg" width="420" height="594" alt="ISET 2026 paper, first page" loading="lazy"></span>
+          <div class="pub__body">
+            <span class="pub__title">A 1-D CNN-Based Day-Ahead Power Consumption Forecasting Model for On-Device Learning <small>(in Korean)</small></span>
+            <p class="pub__authors">Sang-Moon Lee, <b>Hyeon-Deok Choi</b> <small class="muted">· first author (advisor listed first)</small></p>
+            <p class="pub__venue"><i>ISET 2026</i> · Oral · 2026</p>
+            <p class="pub__note">A Fourier-prior 1D-CNN compared with TFT and N-HiTS on measured VRF data for on-device deployment.</p>
+            <p class="pub__result"><span>Key result</span> 17× fewer parameters and 43× less inference computation than TFT, with comparable or better forecasting accuracy.</p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="subhead">Thesis</h3>
+      <ol class="pubs">
+        <li class="pub">
+          <span class="pub__thumb"><img src="assets/papers/thesis2026.jpg" width="420" height="597" alt="M.S. thesis cover" loading="lazy"></span>
+          <div class="pub__body">
+            <span class="pub__title">Resource-Aware Day-Ahead Energy Consumption Forecasting Using Fourier Prior and 1D-CNN Encoder</span>
+            <p class="pub__authors"><b>Hyeondeok Choi</b></p>
+            <p class="pub__venue"><i>M.S. Thesis</i>, Department of Water and IT Engineering, Kyungpook National University · 2026</p>
+            <p class="pub__result"><span>Key result</span> Peak training memory of 22.27 MB vs. 214.16 MB for TFT (~1/10) in experiments on four domestic buildings.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section id="projects" class="section">
+      <h2>Engineering Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <img src="assets/projects/sensing.jpg" width="720" height="480" alt="ESP8266 temperature and humidity sensing node" loading="lazy">
+          <h3>Indoor Climate Sensing &amp; Automated Data Logging</h3>
+          <p>A sensing node that streams indoor and outdoor temperature and humidity over Wi-Fi and logs them automatically. Used to observe how rooms respond to A/C operation.</p>
+          <ul class="kw"><li>ESP8266</li><li>AM2302</li><li>Arduino</li><li>Wi-Fi logging</li></ul>
+        </article>
+        <article class="project">
+          <img src="assets/projects/cfd.jpg" width="720" height="480" alt="ANSYS heat exchanger mesh" loading="lazy">
+          <h3>CFD Analysis of an HVAC Heat Exchanger</h3>
+          <p>Graduate course project. Heat-exchanger modeling, meshing, and CFD to study heat-exchange efficiency versus airflow rate.</p>
+          <ul class="kw"><li>ANSYS</li><li>CFD</li><li>Heat transfer</li></ul>
+        </article>
+        <article class="project">
+          <img src="assets/projects/maglev.jpg" width="720" height="480" alt="Magnetic levitation experiment rig" loading="lazy">
+          <h3>Nonlinear Control of a Magnetic Levitation System</h3>
+          <p>Graduate course project. A feedback-linearization controller that tracks target positions on a real MagLev rig.</p>
+          <ul class="kw"><li>MATLAB</li><li>Simulink</li><li>Feedback linearization</li></ul>
+        </article>
+        <article class="project">
+          <img src="assets/projects/yolo.jpg" width="720" height="480" alt="YOLO detection results for cracks, people, and birds on a remote server" loading="lazy">
+          <h3>Real-Time Remote Object Detection with YOLO</h3>
+          <p>Vision module for a dam/weir patrol-robot project. A webcam stream is sent to a remote server, which detects people, birds, and cracks in real time.</p>
+          <ul class="kw"><li>YOLO</li><li>Video streaming</li><li>Remote inference</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Gallery ============ -->
+    <section id="gallery" class="section">
+      <h2>Conference Gallery</h2>
+      <p class="lead">Selected moments from recent conference presentations.</p>
+      <div class="gallery">
+        <figure>
+          <img src="assets/gallery/iccas2025.jpg" width="720" height="540" alt="Poster presentation at ICCAS 2025, Incheon" loading="lazy">
+          <figcaption><b>ICCAS 2025</b><span>Incheon, Korea · Poster</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/gallery/iset2026.jpg" width="720" height="540" alt="Oral presentation at ISET 2026" loading="lazy">
+          <figcaption><b>ISET 2026</b><span>Korea · Oral presentation</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/gallery/ascc2026.jpg" width="720" height="540" alt="At ASCC 2026, Bali" loading="lazy">
+          <figcaption><b>ASCC 2026</b><span>Bali, Indonesia · Oral presentation</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section id="skills" class="section">
+      <h2>Technical Skills</h2>
+      <dl class="skills">
+        <dt>Programming</dt>
+        <dd>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" height="20">
+          <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" height="20">
+        </dd>
+        <dt>AI &amp; Machine Learning</dt>
+        <dd>
+          <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" height="20">
+          <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" height="20">
+          <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square" alt="XGBoost" height="20">
+          <img src="https://img.shields.io/badge/Reinforcement%20Learning-DQN%20%7C%20PPO-5C3EA8?style=flat-square" alt="Reinforcement Learning (DQN, PPO)" height="20">
+          <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" height="20">
+        </dd>
+        <dt>Modeling &amp; Control</dt>
+        <dd>
+          <img src="https://img.shields.io/badge/MATLAB-E16737?style=flat-square" alt="MATLAB" height="20">
+          <img src="https://img.shields.io/badge/Simulink-0076A8?style=flat-square" alt="Simulink" height="20">
+          <img src="https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logo=ansys&logoColor=black" alt="ANSYS" height="20">
+        </dd>
+        <dt>Embedded Systems &amp; Infrastructure</dt>
+        <dd>
+          <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite" height="20">
+          <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" height="20">
+          <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" height="20">
+          <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266" height="20">
+          <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" height="20">
+        </dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Hyeondeok Choi · Last updated December 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
